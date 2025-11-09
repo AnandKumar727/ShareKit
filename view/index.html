@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <script src="https://cdn.jsdelivr.net/npm/axios@1.6.7/dist/axios.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="./js/login.js"></script>
+</head>
+<body>
+    <div class="grid grid-cols-2 h-screen overflow-hidden">
+        <div class="flex items-center justify-center flex-col space-y-5">
+           <div class="flex gap-1">
+            <img src="images/logo.png" alt="logo" class="w-10">
+            <div class="flex">
+                <h1 class="text-3xl">Shear</h1>
+                <h1 class="text-3xl text-blue-600 font-semibold">Kit</h1>
+            </div>
+           </div>
+           <h1 class="text-5xl capitalize font-bold">welcome back !</h1>
+           <p class="text-gray-500 text-lg">Add your info to use our services</p>
+
+           <form class="flex flex-col gap-3 w-9/12" onsubmit="login(event)" autocomplete="off">
+            <input 
+            type="email" 
+            name="email"
+            placeholder="Your E-mail"
+            class="border rounded p-3"
+            required
+            >
+
+            <input 
+            type="password" 
+            name="password"
+            placeholder="Password"
+            class="border rounded p-3"
+            required
+            >
+
+            <button 
+            class="bg-zinc-600 text-white py-3 rounded"
+            >
+                SignIn
+            </button>
+           </form>
+           <div>
+            <label>Don't have an account </label>
+            <a 
+            href="signup.html"
+            class=" font-semibold"
+            >Create Account ?</a>
+           </div>
+        </div>
+        
+        <div>
+            <img 
+            src="images/login-bg.jpg" 
+            class="w-full h-full"
+            alt="login">
+        </div>
+    </div>
+</body>
+</html>
